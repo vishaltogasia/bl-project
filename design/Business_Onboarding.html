@@ -1,0 +1,445 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Business Onboarding — Snapit</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="7d7bcde4ae0c0604===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'olive-green': '#4C4529',
+        'olive-hover': '#363016',
+        'olive-tint': '#EEE2BC',
+        'olive-soft': '#FDF0CA',
+        'deep-burgundy': '#4E1C1D',
+        'burgundy-hover': '#380B0E',
+        'burgundy-tint': '#FFDAD8',
+        'burgundy-soft': '#FFEDEB',
+        'warm-cream': '#D0C2AB',
+        'soft-ivory': '#F5F0E6',
+        'charcoal-brown': '#302B23',
+        'warm-border': '#E5DAC8',
+        'muted-text': '#777064',
+        'white': '#FFFFFF',
+        'success': '#4C4529',
+        'on-success': '#FFFFFF',
+        'warning': '#807757',
+        'on-warning': '#070707',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#4C4529',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EEE2BC',
+        'light-on-primary-container': '#211B04',
+        'light-secondary': '#4E1C1D',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEDEB',
+        'light-on-secondary-container': '#380B0E',
+        'light-surface': '#F5F0E6',
+        'light-surface-container-low': '#FAEFE3',
+        'light-surface-container': '#FFFFFF',
+        'light-surface-container-high': '#EBE1D5',
+        'light-surface-warm': '#D0C2AB',
+        'light-on-surface': '#302B23',
+        'light-on-surface-variant': '#645D54',
+        'light-outline': '#E5DAC8',
+        'light-outline-strong': '#CEC5B9',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.1px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.6px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-soft-ivory text-charcoal-brown font-body antialiased min-h-screen flex flex-col">
+
+  <!-- Onboarding Header -->
+  <header class="bg-white border-b border-warm-border">
+    <div class="max-w-4xl mx-auto px-6 h-16 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-2.5">
+        <span class="w-8 h-8 rounded bg-olive-green text-white inline-flex items-center justify-center">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">layers</span>
+        </span>
+        <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-charcoal-brown">Snapit</span>
+      </div>
+
+      <div class="flex items-center gap-4">
+        <span id="save-status" class="hidden font-label text-label-md text-olive-green items-center gap-1">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">check_circle</span>
+          Progress saved
+        </span>
+        <button id="save-progress-btn" type="button" class="px-3.5 py-1.5 rounded border border-warm-border bg-white text-charcoal-brown hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+          Save Progress
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-3xl w-full mx-auto px-6 py-10 md:py-14 flex flex-col gap-8">
+    <!-- Progress Indicator -->
+    <div id="progress-wrapper" class="flex flex-col gap-3">
+      <div class="flex items-center justify-between">
+        <span id="step-counter" class="font-label text-label-md text-olive-green">Step 1 of 4</span>
+        <span id="step-label" class="font-label text-label-md text-light-on-surface-variant">Business Information</span>
+      </div>
+      <div class="grid grid-cols-4 gap-2">
+        <div id="bar-1" class="h-1.5 rounded-full bg-olive-green transition-colors duration-state-change"></div>
+        <div id="bar-2" class="h-1.5 rounded-full bg-warm-border transition-colors duration-state-change"></div>
+        <div id="bar-3" class="h-1.5 rounded-full bg-warm-border transition-colors duration-state-change"></div>
+        <div id="bar-4" class="h-1.5 rounded-full bg-warm-border transition-colors duration-state-change"></div>
+      </div>
+    </div>
+
+    <!-- Step Card -->
+    <section class="bg-white rounded-lg border border-warm-border p-6 md:p-8 shadow-sm">
+      <!-- STEP 1: Business Information -->
+      <div id="step-1" class="flex flex-col gap-6">
+        <div>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-charcoal-brown">Tell us about your business</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-1">
+            We will use these details to pre-configure your workspace, invoices, and client portal.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <label class="flex flex-col gap-1.5 md:col-span-2">
+            <span class="font-label text-label-md text-charcoal-brown">Business Name</span>
+            <input type="text" value="Northwind Roasters Co." class="w-full rounded border border-warm-border bg-white px-3.5 py-2.5 text-body-md text-charcoal-brown focus:border-olive-green focus:ring-1 focus:ring-olive-green focus:outline-none">
+          </label>
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-charcoal-brown">Website</span>
+            <input type="url" value="https://northwindroasters.co" class="w-full rounded border border-warm-border bg-white px-3.5 py-2.5 text-body-md text-charcoal-brown focus:border-olive-green focus:ring-1 focus:ring-olive-green focus:outline-none">
+          </label>
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-charcoal-brown">Business Email</span>
+            <input type="email" value="hello@northwindroasters.co" class="w-full rounded border border-warm-border bg-white px-3.5 py-2.5 text-body-md text-charcoal-brown focus:border-olive-green focus:ring-1 focus:ring-olive-green focus:outline-none">
+          </label>
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-charcoal-brown">Phone Number</span>
+            <input type="tel" value="+1 (503) 555-0194" class="w-full rounded border border-warm-border bg-white px-3.5 py-2.5 text-body-md text-charcoal-brown focus:border-olive-green focus:ring-1 focus:ring-olive-green focus:outline-none">
+          </label>
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-charcoal-brown">Business Location</span>
+            <input type="text" value="Portland, Oregon, US" class="w-full rounded border border-warm-border bg-white px-3.5 py-2.5 text-body-md text-charcoal-brown focus:border-olive-green focus:ring-1 focus:ring-olive-green focus:outline-none">
+          </label>
+        </div>
+      </div>
+
+      <!-- STEP 2: Industry Selection -->
+      <div id="step-2" class="hidden flex-col gap-6">
+        <div>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-charcoal-brown">Select your industry</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-1">
+            Snapit tailors pipeline stages and automation templates to match how your team operates.
+          </p>
+        </div>
+
+        <div id="industry-grid" class="grid grid-cols-2 sm:grid-cols-4 gap-3.5">
+          <button type="button" data-industry="E-commerce" class="industry-card selected-industry p-4 rounded-lg border-2 border-deep-burgundy bg-burgundy-soft text-left flex flex-col gap-2 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px] text-deep-burgundy" aria-hidden="true">storefront</span>
+            <span class="font-title text-title-md text-charcoal-brown">E-commerce</span>
+          </button>
+          <button type="button" data-industry="Retail" class="industry-card p-4 rounded-lg border border-warm-border bg-white hover:border-olive-green text-left flex flex-col gap-2 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px] text-olive-green" aria-hidden="true">shopping_bag</span>
+            <span class="font-title text-title-md text-charcoal-brown">Retail</span>
+          </button>
+          <button type="button" data-industry="Technology" class="industry-card p-4 rounded-lg border border-warm-border bg-white hover:border-olive-green text-left flex flex-col gap-2 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px] text-olive-green" aria-hidden="true">memory</span>
+            <span class="font-title text-title-md text-charcoal-brown">Technology</span>
+          </button>
+          <button type="button" data-industry="Healthcare" class="industry-card p-4 rounded-lg border border-warm-border bg-white hover:border-olive-green text-left flex flex-col gap-2 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px] text-olive-green" aria-hidden="true">medical_services</span>
+            <span class="font-title text-title-md text-charcoal-brown">Healthcare</span>
+          </button>
+          <button type="button" data-industry="Education" class="industry-card p-4 rounded-lg border border-warm-border bg-white hover:border-olive-green text-left flex flex-col gap-2 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px] text-olive-green" aria-hidden="true">school</span>
+            <span class="font-title text-title-md text-charcoal-brown">Education</span>
+          </button>
+          <button type="button" data-industry="Consulting" class="industry-card p-4 rounded-lg border border-warm-border bg-white hover:border-olive-green text-left flex flex-col gap-2 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px] text-olive-green" aria-hidden="true">business_center</span>
+            <span class="font-title text-title-md text-charcoal-brown">Consulting</span>
+          </button>
+          <button type="button" data-industry="Manufacturing" class="industry-card p-4 rounded-lg border border-warm-border bg-white hover:border-olive-green text-left flex flex-col gap-2 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px] text-olive-green" aria-hidden="true">precision_manufacturing</span>
+            <span class="font-title text-title-md text-charcoal-brown">Manufacturing</span>
+          </button>
+          <button type="button" data-industry="Other" class="industry-card p-4 rounded-lg border border-warm-border bg-white hover:border-olive-green text-left flex flex-col gap-2 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px] text-olive-green" aria-hidden="true">category</span>
+            <span class="font-title text-title-md text-charcoal-brown">Other</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- STEP 3: Team Setup -->
+      <div id="step-3" class="hidden flex-col gap-6">
+        <div class="flex items-start justify-between gap-4">
+          <div>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-charcoal-brown">Invite your team</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-1">
+              Add collaborators now or skip and invite them later from Settings.
+            </p>
+          </div>
+          <button id="skip-team-btn" type="button" class="font-label text-label-md text-deep-burgundy hover:underline shrink-0">Skip for now</button>
+        </div>
+
+        <div id="team-rows" class="flex flex-col gap-3">
+          <div class="grid grid-cols-1 sm:grid-cols-12 gap-3 items-center">
+            <input type="email" value="david.chen@northwindroasters.co" placeholder="teammate@company.com" class="sm:col-span-7 rounded border border-warm-border bg-white px-3.5 py-2.5 text-body-md text-charcoal-brown focus:border-olive-green focus:ring-1 focus:ring-olive-green focus:outline-none">
+            <select class="sm:col-span-5 rounded border border-warm-border bg-white px-3.5 py-2.5 text-body-md text-charcoal-brown focus:border-olive-green focus:ring-1 focus:ring-olive-green focus:outline-none">
+              <option selected>Admin</option>
+              <option>Manager</option>
+              <option>Employee</option>
+            </select>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-12 gap-3 items-center">
+            <input type="email" value="maya.patel@northwindroasters.co" placeholder="teammate@company.com" class="sm:col-span-7 rounded border border-warm-border bg-white px-3.5 py-2.5 text-body-md text-charcoal-brown focus:border-olive-green focus:ring-1 focus:ring-olive-green focus:outline-none">
+            <select class="sm:col-span-5 rounded border border-warm-border bg-white px-3.5 py-2.5 text-body-md text-charcoal-brown focus:border-olive-green focus:ring-1 focus:ring-olive-green focus:outline-none">
+              <option>Admin</option>
+              <option selected>Manager</option>
+              <option>Employee</option>
+            </select>
+          </div>
+        </div>
+
+        <button id="add-member-btn" type="button" class="self-start inline-flex items-center gap-1.5 font-label text-label-md text-olive-green hover:underline">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+          Add another team member
+        </button>
+      </div>
+
+      <!-- STEP 4: CRM Configuration -->
+      <div id="step-4" class="hidden flex-col gap-6">
+        <div>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-charcoal-brown">Configure your CRM</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-1">
+            Select your primary goals and active modules. You can adjust these anytime.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-5">
+          <div>
+            <p class="font-label text-label-md text-charcoal-brown mb-2.5">Primary Business Goals</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <label class="flex items-center gap-3 p-3.5 rounded-lg border border-deep-burgundy bg-burgundy-soft cursor-pointer">
+                <input type="checkbox" checked class="rounded border-warm-border text-deep-burgundy focus:ring-deep-burgundy">
+                <span class="font-label text-label-lg text-charcoal-brown">Centralize lead tracking</span>
+              </label>
+              <label class="flex items-center gap-3 p-3.5 rounded-lg border border-deep-burgundy bg-burgundy-soft cursor-pointer">
+                <input type="checkbox" checked class="rounded border-warm-border text-deep-burgundy focus:ring-deep-burgundy">
+                <span class="font-label text-label-lg text-charcoal-brown">Automate follow-up sequences</span>
+              </label>
+              <label class="flex items-center gap-3 p-3.5 rounded-lg border border-warm-border bg-white cursor-pointer">
+                <input type="checkbox" class="rounded border-warm-border text-olive-green focus:ring-olive-green">
+                <span class="font-label text-label-lg text-charcoal-brown">Streamline client invoicing</span>
+              </label>
+              <label class="flex items-center gap-3 p-3.5 rounded-lg border border-warm-border bg-white cursor-pointer">
+                <input type="checkbox" class="rounded border-warm-border text-olive-green focus:ring-olive-green">
+                <span class="font-label text-label-lg text-charcoal-brown">Track team revenue targets</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 border-t border-warm-border">
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-charcoal-brown">Default Pipeline Template</span>
+              <select class="rounded border border-warm-border bg-white px-3.5 py-2.5 text-body-md text-charcoal-brown focus:border-olive-green focus:ring-1 focus:ring-olive-green focus:outline-none">
+                <option selected>Standard B2B (7 stages)</option>
+                <option>Fast-Cycle Sales (5 stages)</option>
+                <option>Account Renewal (4 stages)</option>
+              </select>
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-charcoal-brown">Workspace Currency</span>
+              <select class="rounded border border-warm-border bg-white px-3.5 py-2.5 text-body-md text-charcoal-brown focus:border-olive-green focus:ring-1 focus:ring-olive-green focus:outline-none">
+                <option selected>USD ($)</option>
+                <option>EUR (€)</option>
+                <option>GBP (£)</option>
+              </select>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <!-- COMPLETION SCREEN -->
+      <div id="step-complete" class="hidden flex-col items-center text-center py-8 gap-5">
+        <span class="w-14 h-14 rounded-full bg-olive-tint text-olive-green inline-flex items-center justify-center">
+          <span class="material-symbols-outlined text-[30px]" aria-hidden="true">check_circle</span>
+        </span>
+        <div class="flex flex-col gap-2 max-w-md">
+          <h1 data-design-text-token="display-md" class="font-display text-display-md-mobile text-charcoal-brown">Your workspace is ready!</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Northwind Roasters Co. is configured with your E-commerce pipeline, team roles, and starter automations.
+          </p>
+        </div>
+        <a href="../main-dashboard/MainDashboard.html" class="mt-2 inline-flex items-center gap-2 px-6 py-3 rounded bg-olive-green text-white hover:bg-olive-hover font-label text-label-lg transition-colors duration-state-change">
+          <span>Open Main Dashboard</span>
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+
+      <!-- Wizard Footer Controls -->
+      <div id="wizard-footer" class="mt-8 pt-6 border-t border-warm-border flex items-center justify-between gap-4">
+        <button id="back-btn" type="button" disabled class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded border border-warm-border bg-white text-charcoal-brown hover:bg-light-surface-container-low font-label text-label-lg disabled:bg-soft-ivory disabled:text-light-on-surface-variant disabled:cursor-not-allowed transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+          <span>Back</span>
+        </button>
+
+        <button id="next-btn" type="button" class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded bg-olive-green text-white hover:bg-olive-hover font-label text-label-lg transition-colors duration-state-change">
+          <span id="next-btn-label">Continue</span>
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    let currentStep = 1;
+    const labels = ['Business Information', 'Industry Selection', 'Team Setup', 'CRM Configuration'];
+
+    function renderStep() {
+      for (let i = 1; i <= 4; i++) {
+        const el = document.getElementById(`step-${i}`);
+        const bar = document.getElementById(`bar-${i}`);
+        if (i === currentStep) {
+          el.classList.remove('hidden');
+          el.classList.add('flex');
+        } else {
+          el.classList.add('hidden');
+          el.classList.remove('flex');
+        }
+        bar.className = i <= currentStep
+          ? 'h-1.5 rounded-full bg-olive-green transition-colors duration-state-change'
+          : 'h-1.5 rounded-full bg-warm-border transition-colors duration-state-change';
+      }
+
+      const completeEl = document.getElementById('step-complete');
+      const footerEl = document.getElementById('wizard-footer');
+      const progressWrapper = document.getElementById('progress-wrapper');
+
+      if (currentStep > 4) {
+        completeEl.classList.remove('hidden');
+        completeEl.classList.add('flex');
+        footerEl.classList.add('hidden');
+        progressWrapper.classList.add('hidden');
+      } else {
+        completeEl.classList.add('hidden');
+        completeEl.classList.remove('flex');
+        footerEl.classList.remove('hidden');
+        progressWrapper.classList.remove('hidden');
+        document.getElementById('step-counter').textContent = `Step ${currentStep} of 4`;
+        document.getElementById('step-label').textContent = labels[currentStep - 1];
+        document.getElementById('back-btn').disabled = currentStep === 1;
+        document.getElementById('next-btn-label').textContent = currentStep === 4 ? 'Finish Setup' : 'Continue';
+      }
+    }
+
+    document.getElementById('next-btn').addEventListener('click', () => {
+      if (currentStep <= 4) { currentStep += 1; renderStep(); }
+    });
+    document.getElementById('back-btn').addEventListener('click', () => {
+      if (currentStep > 1) { currentStep -= 1; renderStep(); }
+    });
+    document.getElementById('skip-team-btn').addEventListener('click', () => {
+      currentStep = 4; renderStep();
+    });
+
+    document.querySelectorAll('.industry-card').forEach(card => {
+      card.addEventListener('click', () => {
+        document.querySelectorAll('.industry-card').forEach(c => {
+          c.className = 'industry-card p-4 rounded-lg border border-warm-border bg-white hover:border-olive-green text-left flex flex-col gap-2 transition-colors duration-state-change';
+        });
+        card.className = 'industry-card p-4 rounded-lg border-2 border-deep-burgundy bg-burgundy-soft text-left flex flex-col gap-2 transition-colors duration-state-change';
+      });
+    });
+
+    document.getElementById('add-member-btn').addEventListener('click', () => {
+      const row = document.createElement('div');
+      row.className = 'grid grid-cols-1 sm:grid-cols-12 gap-3 items-center';
+      row.innerHTML = `
+        <input type="email" placeholder="teammate@company.com" class="sm:col-span-7 rounded border border-warm-border bg-white px-3.5 py-2.5 text-body-md text-charcoal-brown focus:border-olive-green focus:ring-1 focus:ring-olive-green focus:outline-none">
+        <select class="sm:col-span-5 rounded border border-warm-border bg-white px-3.5 py-2.5 text-body-md text-charcoal-brown focus:border-olive-green focus:ring-1 focus:ring-olive-green focus:outline-none">
+          <option>Admin</option>
+          <option>Manager</option>
+          <option selected>Employee</option>
+        </select>
+      `;
+      document.getElementById('team-rows').appendChild(row);
+    });
+
+    document.getElementById('save-progress-btn').addEventListener('click', () => {
+      const status = document.getElementById('save-status');
+      status.classList.remove('hidden');
+      status.classList.add('inline-flex');
+      setTimeout(() => {
+        status.classList.add('hidden');
+        status.classList.remove('inline-flex');
+      }, 2400);
+    });
+  </script>
+
+
+</body></html>

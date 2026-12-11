@@ -1,0 +1,535 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snapit — Business, made effortless.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="7d7bcde4ae0c0604===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'olive-green': '#4C4529',
+        'olive-hover': '#363016',
+        'olive-tint': '#EEE2BC',
+        'olive-soft': '#FDF0CA',
+        'deep-burgundy': '#4E1C1D',
+        'burgundy-hover': '#380B0E',
+        'burgundy-tint': '#FFDAD8',
+        'burgundy-soft': '#FFEDEB',
+        'warm-cream': '#D0C2AB',
+        'soft-ivory': '#F5F0E6',
+        'charcoal-brown': '#302B23',
+        'warm-border': '#E5DAC8',
+        'muted-text': '#777064',
+        'white': '#FFFFFF',
+        'success': '#4C4529',
+        'on-success': '#FFFFFF',
+        'warning': '#807757',
+        'on-warning': '#070707',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#4C4529',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EEE2BC',
+        'light-on-primary-container': '#211B04',
+        'light-secondary': '#4E1C1D',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEDEB',
+        'light-on-secondary-container': '#380B0E',
+        'light-surface': '#F5F0E6',
+        'light-surface-container-low': '#FAEFE3',
+        'light-surface-container': '#FFFFFF',
+        'light-surface-container-high': '#EBE1D5',
+        'light-surface-warm': '#D0C2AB',
+        'light-on-surface': '#302B23',
+        'light-on-surface-variant': '#645D54',
+        'light-outline': '#E5DAC8',
+        'light-outline-strong': '#CEC5B9',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.1px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.6px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    html { scroll-behavior: smooth; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    .animate-fade-up { animation: fadeUp 320ms cubic-bezier(0.2, 0, 0, 1) forwards; }
+  </style>
+</head>
+<body class="bg-soft-ivory text-charcoal-brown font-body antialiased min-h-screen flex flex-col">
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-30 bg-soft-ivory border-b border-warm-border">
+    <div class="max-w-[1200px] mx-auto px-6 h-16 flex items-center justify-between gap-6">
+      <a href="#" class="flex items-center gap-2.5 shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-olive-green rounded">
+        <span class="w-8 h-8 rounded bg-olive-green text-white inline-flex items-center justify-center">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">layers</span>
+        </span>
+        <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-charcoal-brown tracking-tight">Snapit</span>
+      </a>
+
+      <nav aria-label="Primary" class="hidden md:flex items-center gap-7">
+        <a href="#preview" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-charcoal-brown transition-colors duration-state-change">Product</a>
+        <a href="#benefits" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-charcoal-brown transition-colors duration-state-change">Solutions</a>
+        <a href="#features" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-charcoal-brown transition-colors duration-state-change">Features</a>
+        <a href="#pricing" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-charcoal-brown transition-colors duration-state-change">Pricing</a>
+        <a href="#resources" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-charcoal-brown transition-colors duration-state-change">Resources</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="../auth-login-register/LoginRegister.html?mode=login" data-design-text-token="label-lg" class="hidden sm:inline-flex items-center px-3.5 py-2 rounded font-label text-label-lg text-charcoal-brown hover:bg-light-surface-container-high transition-colors duration-state-change">Login</a>
+        <!-- COMPONENT: button-primary -->
+        <a href="../auth-login-register/LoginRegister.html?mode=register" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded bg-olive-green text-white hover:bg-olive-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-olive-green focus-visible:ring-offset-2 transition-colors duration-state-change">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Get Started</span>
+        </a>
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle menu" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-9 h-9 rounded border border-warm-border bg-white text-charcoal-brown">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-warm-border bg-white px-6 py-4">
+      <nav class="flex flex-col gap-3">
+        <a href="#preview" class="py-1.5 font-label text-label-lg text-charcoal-brown">Product</a>
+        <a href="#benefits" class="py-1.5 font-label text-label-lg text-charcoal-brown">Solutions</a>
+        <a href="#features" class="py-1.5 font-label text-label-lg text-charcoal-brown">Features</a>
+        <a href="#pricing" class="py-1.5 font-label text-label-lg text-charcoal-brown">Pricing</a>
+        <a href="#resources" class="py-1.5 font-label text-label-lg text-charcoal-brown">Resources</a>
+        <a href="../auth-login-register/LoginRegister.html?mode=login" class="py-1.5 font-label text-label-lg text-deep-burgundy">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Hero Section -->
+    <section class="max-w-[1200px] mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-24">
+      <div class="max-w-3xl mx-auto text-center flex flex-col items-center gap-6 animate-fade-up">
+        <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-charcoal-brown text-balance">
+          Business, made <span class="text-olive-green italic">effortless.</span>
+        </h1>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-2xl text-pretty">
+          Manage customers, streamline operations, automate workflows and grow your business — all from one powerful platform.
+        </p>
+        <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+          <!-- COMPONENT: button-primary -->
+          <a href="../auth-login-register/LoginRegister.html?mode=register" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-olive-green text-white hover:bg-olive-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-olive-green focus-visible:ring-offset-2 transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Get Started</span>
+          </a>
+          <!-- COMPONENT: button-tertiary -->
+          <a href="#features" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-white text-charcoal-brown border border-warm-border hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-olive-green transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Explore Snapit</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Realistic Product Dashboard Preview -->
+      <div id="preview" class="mt-14 md:mt-16 rounded-lg border border-warm-border bg-white shadow-sm overflow-hidden">
+        <!-- Window Chrome -->
+        <div class="bg-light-surface-container-low border-b border-warm-border px-4 py-3 flex items-center justify-between">
+          <div class="flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-warm-cream"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-warm-cream"></span>
+            <span class="w-2.5 h-2.5 rounded-full bg-warm-cream"></span>
+          </div>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">app.snapit.co/overview</span>
+          <span class="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-olive-tint text-light-on-primary-container font-label text-label-md shrink-0">Live Workspace</span>
+        </div>
+
+        <!-- Embedded App Preview -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 bg-soft-ivory">
+          <!-- Mini Sidebar -->
+          <aside class="hidden lg:flex lg:col-span-3 flex-col gap-1 bg-white border-r border-warm-border p-4">
+            <div class="flex items-center gap-2 px-2.5 py-2 mb-3 border-b border-warm-border pb-3">
+              <span class="w-6 h-6 rounded bg-olive-green text-white inline-flex items-center justify-center text-label-md font-label">N</span>
+              <span class="font-label text-label-lg text-charcoal-brown">Northwind Studio</span>
+            </div>
+            <div class="flex items-center gap-2.5 px-3 py-2 rounded bg-olive-tint text-light-on-primary-container font-label text-label-md">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">dashboard</span>
+              <span>Overview</span>
+            </div>
+            <div class="flex items-center gap-2.5 px-3 py-2 rounded text-light-on-surface-variant font-label text-label-md">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">group</span>
+              <span>CRM &amp; Leads</span>
+            </div>
+            <div class="flex items-center gap-2.5 px-3 py-2 rounded text-light-on-surface-variant font-label text-label-md">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">view_kanban</span>
+              <span>Sales Pipeline</span>
+            </div>
+            <div class="flex items-center gap-2.5 px-3 py-2 rounded text-light-on-surface-variant font-label text-label-md">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">account_tree</span>
+              <span>Automations</span>
+            </div>
+            <div class="flex items-center gap-2.5 px-3 py-2 rounded text-light-on-surface-variant font-label text-label-md">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">bar_chart</span>
+              <span>Analytics</span>
+            </div>
+          </aside>
+
+          <!-- Mini Main Canvas -->
+          <div class="lg:col-span-9 p-6 flex flex-col gap-5">
+            <div class="flex flex-wrap items-center justify-between gap-4">
+              <div>
+                <p class="font-label text-label-md text-light-on-surface-variant">Q4 Operations Summary</p>
+                <h2 class="font-headline text-headline-sm text-charcoal-brown">Good morning, Claire</h2>
+              </div>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-olive-green text-white font-label text-label-md">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+                New Deal
+              </span>
+            </div>
+
+            <!-- 3 Mini KPIs -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div class="bg-white rounded-lg border border-warm-border p-4">
+                <p class="font-label text-label-md text-light-on-surface-variant">Monthly Revenue</p>
+                <div class="mt-2 flex items-baseline justify-between">
+                  <span class="font-headline text-headline-md text-charcoal-brown tabular-nums">$148,920</span>
+                  <span class="font-label text-label-md text-olive-green tabular-nums">+14.2%</span>
+                </div>
+              </div>
+              <div class="bg-white rounded-lg border border-warm-border p-4">
+                <p class="font-label text-label-md text-light-on-surface-variant">Active Pipeline</p>
+                <div class="mt-2 flex items-baseline justify-between">
+                  <span class="font-headline text-headline-md text-charcoal-brown tabular-nums">$312,400</span>
+                  <span class="font-label text-label-md text-deep-burgundy tabular-nums">38 deals</span>
+                </div>
+              </div>
+              <div class="bg-white rounded-lg border border-warm-border p-4">
+                <p class="font-label text-label-md text-light-on-surface-variant">Conversion Rate</p>
+                <div class="mt-2 flex items-baseline justify-between">
+                  <span class="font-headline text-headline-md text-charcoal-brown tabular-nums">28.4%</span>
+                  <span class="font-label text-label-md text-olive-green tabular-nums">+3.1%</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Chart + Recent Deals Split -->
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-4">
+              <div class="md:col-span-3 bg-white rounded-lg border border-warm-border p-4 flex flex-col justify-between gap-3">
+                <div class="flex items-center justify-between">
+                  <span class="font-title text-title-md text-charcoal-brown">Revenue Trajectory</span>
+                  <div class="flex items-center gap-3 font-label text-label-md text-light-on-surface-variant">
+                    <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-olive-green"></span>Current</span>
+                    <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-deep-burgundy"></span>Target</span>
+                  </div>
+                </div>
+                <svg viewBox="0 0 360 110" class="w-full h-28" aria-label="Revenue performance chart">
+                  <line x1="0" y1="25" x2="360" y2="25" stroke="#E5DAC8" stroke-dasharray="3 3"></line>
+                  <line x1="0" y1="60" x2="360" y2="60" stroke="#E5DAC8" stroke-dasharray="3 3"></line>
+                  <line x1="0" y1="95" x2="360" y2="95" stroke="#E5DAC8"></line>
+                  <path d="M10 88 L70 76 L130 68 L190 52 L250 44 L310 28 L350 18" fill="none" stroke="#4C4529" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                  <path d="M10 92 L70 84 L130 80 L190 70 L250 62 L310 50 L350 42" fill="none" stroke="#4E1C1D" stroke-width="1.75" stroke-dasharray="4 4" stroke-linecap="round"></path>
+                  <circle cx="350" cy="18" r="4" fill="#4C4529"></circle>
+                </svg>
+              </div>
+              <div class="md:col-span-2 bg-white rounded-lg border border-warm-border p-4 flex flex-col gap-3">
+                <span class="font-title text-title-md text-charcoal-brown">Recent Leads</span>
+                <div class="divide-y divide-warm-border">
+                  <div class="py-2 flex items-center justify-between gap-2">
+                    <div>
+                      <p class="font-body text-body-sm font-medium text-charcoal-brown">Elena Rostova</p>
+                      <p class="font-body text-label-md text-light-on-surface-variant">Kestrel Logistics</p>
+                    </div>
+                    <span class="px-2 py-0.5 rounded-full bg-olive-tint text-light-on-primary-container font-label text-label-md">Qualified</span>
+                  </div>
+                  <div class="py-2 flex items-center justify-between gap-2">
+                    <div>
+                      <p class="font-body text-body-sm font-medium text-charcoal-brown">Marcus Vance</p>
+                      <p class="font-body text-label-md text-light-on-surface-variant">Vance Advisory</p>
+                    </div>
+                    <span class="px-2 py-0.5 rounded-full bg-burgundy-soft text-light-on-secondary-container font-label text-label-md">Proposal</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Features Section -->
+    <section id="features" class="border-t border-warm-border bg-white py-20">
+      <div class="max-w-[1200px] mx-auto px-6">
+        <div class="max-w-2xl mb-12">
+          <p data-design-text-token="label-md" class="font-label text-label-md text-deep-burgundy uppercase tracking-wider mb-2">Platform Capabilities</p>
+          <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-charcoal-brown text-balance">
+            Every core system, unified in one workspace.
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="p-6 rounded-lg border border-warm-border bg-soft-ivory flex flex-col gap-3">
+            <span class="w-9 h-9 rounded bg-white border border-warm-border text-olive-green inline-flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">contacts</span>
+            </span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-charcoal-brown">Smart CRM</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Centralize every client record, note, and interaction history without clutter.</p>
+          </div>
+
+          <div class="p-6 rounded-lg border border-warm-border bg-soft-ivory flex flex-col gap-3">
+            <span class="w-9 h-9 rounded bg-white border border-warm-border text-olive-green inline-flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person_search</span>
+            </span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-charcoal-brown">Lead Management</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Capture, score, and route inbound inquiries to the right representative.</p>
+          </div>
+
+          <div class="p-6 rounded-lg border border-warm-border bg-soft-ivory flex flex-col gap-3">
+            <span class="w-9 h-9 rounded bg-white border border-warm-border text-olive-green inline-flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">view_kanban</span>
+            </span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-charcoal-brown">Sales Pipeline</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Visual drag-and-drop stages with deal values and close probabilities.</p>
+          </div>
+
+          <div class="p-6 rounded-lg border border-warm-border bg-soft-ivory flex flex-col gap-3">
+            <span class="w-9 h-9 rounded bg-white border border-warm-border text-olive-green inline-flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">account_tree</span>
+            </span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-charcoal-brown">Workflow Automation</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Trigger follow-ups, assignments, and welcome sequences automatically.</p>
+          </div>
+
+          <div class="p-6 rounded-lg border border-warm-border bg-soft-ivory flex flex-col gap-3">
+            <span class="w-9 h-9 rounded bg-white border border-warm-border text-olive-green inline-flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">handshake</span>
+            </span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-charcoal-brown">Customer Management</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Track purchases, renewals, and account health from a single profile.</p>
+          </div>
+
+          <div class="p-6 rounded-lg border border-warm-border bg-soft-ivory flex flex-col gap-3">
+            <span class="w-9 h-9 rounded bg-white border border-warm-border text-olive-green inline-flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">monitoring</span>
+            </span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-charcoal-brown">Business Analytics</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Monitor revenue, conversion velocity, and team output in real time.</p>
+          </div>
+
+          <div class="p-6 rounded-lg border border-warm-border bg-soft-ivory flex flex-col gap-3">
+            <span class="w-9 h-9 rounded bg-white border border-warm-border text-olive-green inline-flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">task_alt</span>
+            </span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-charcoal-brown">Task Management</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Keep daily client deliverables and internal follow-ups on schedule.</p>
+          </div>
+
+          <div class="p-6 rounded-lg border border-warm-border bg-soft-ivory flex flex-col gap-3">
+            <span class="w-9 h-9 rounded bg-white border border-warm-border text-olive-green inline-flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">receipt_long</span>
+            </span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-charcoal-brown">Invoicing and Payments</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Send branded invoices directly from won deals and reconcile payments.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="border-t border-warm-border bg-soft-ivory py-20">
+      <div class="max-w-[1200px] mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        <div class="lg:col-span-5 flex flex-col gap-4">
+          <p data-design-text-token="label-md" class="font-label text-label-md text-olive-green uppercase tracking-wider">Why Snapit</p>
+          <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-charcoal-brown text-balance">
+            Built for teams that value clarity over noise.
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            Replace disconnected spreadsheets and rigid legacy tools with a calm, structured operating system that scales from your first ten clients to ten thousand.
+          </p>
+        </div>
+
+        <div class="lg:col-span-7 bg-white rounded-lg border border-warm-border divide-y divide-warm-border">
+          <div class="p-5 flex items-start gap-4">
+            <span class="material-symbols-outlined text-[20px] text-olive-green mt-0.5" aria-hidden="true">schedule</span>
+            <div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-charcoal-brown">Save time through automation</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mt-1">Eliminate repetitive data entry and manual follow-up reminders with visual rules.</p>
+            </div>
+          </div>
+          <div class="p-5 flex items-start gap-4">
+            <span class="material-symbols-outlined text-[20px] text-olive-green mt-0.5" aria-hidden="true">diversity_3</span>
+            <div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-charcoal-brown">Manage customers efficiently</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mt-1">Give sales, support, and billing one shared source of truth for every account.</p>
+            </div>
+          </div>
+          <div class="p-5 flex items-start gap-4">
+            <span class="material-symbols-outlined text-[20px] text-olive-green mt-0.5" aria-hidden="true">trending_up</span>
+            <div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-charcoal-brown">Improve sales performance</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mt-1">Spot stalled deals early and keep pipeline momentum predictable week over week.</p>
+            </div>
+          </div>
+          <div class="p-5 flex items-start gap-4">
+            <span class="material-symbols-outlined text-[20px] text-olive-green mt-0.5" aria-hidden="true">checklist</span>
+            <div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-charcoal-brown">Organize daily operations</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mt-1">Connect tasks, invoices, and client milestones so nothing slips through the cracks.</p>
+            </div>
+          </div>
+          <div class="p-5 flex items-start gap-4">
+            <span class="material-symbols-outlined text-[20px] text-deep-burgundy mt-0.5" aria-hidden="true">insights</span>
+            <div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-charcoal-brown">Make better business decisions</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mt-1">Turn raw pipeline and revenue metrics into clear, exportable executive reports.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section id="pricing" class="bg-deep-burgundy text-soft-ivory py-20">
+      <div class="max-w-[1200px] mx-auto px-6 text-center flex flex-col items-center gap-6">
+        <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-soft-ivory max-w-2xl text-balance">
+          Everything your business needs. One simple platform.
+        </h2>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-warm-cream max-w-xl">
+          Start with a 14-day guided workspace. No credit card required.
+        </p>
+        <a href="../auth-login-register/LoginRegister.html?mode=register" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-soft-ivory text-charcoal-brown hover:bg-warm-cream font-label text-label-lg transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-soft-ivory">
+          <span>Start Building with Snapit</span>
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="resources" class="bg-white border-t border-warm-border py-14">
+    <div class="max-w-[1200px] mx-auto px-6">
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-8 pb-12 border-b border-warm-border">
+        <div class="col-span-2 sm:col-span-3 lg:col-span-1 flex flex-col gap-3">
+          <div class="flex items-center gap-2">
+            <span class="w-7 h-7 rounded bg-olive-green text-white inline-flex items-center justify-center">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">layers</span>
+            </span>
+            <span class="font-headline text-title-md text-charcoal-brown">Snapit</span>
+          </div>
+          <p class="font-body text-body-sm text-light-on-surface-variant">Business, made effortless.</p>
+        </div>
+
+        <div class="flex flex-col gap-2.5">
+          <h3 class="font-label text-label-md text-charcoal-brown">Product</h3>
+          <a href="#features" class="font-body text-body-sm text-light-on-surface-variant hover:text-charcoal-brown">Smart CRM</a>
+          <a href="#features" class="font-body text-body-sm text-light-on-surface-variant hover:text-charcoal-brown">Sales Pipeline</a>
+          <a href="#features" class="font-body text-body-sm text-light-on-surface-variant hover:text-charcoal-brown">Automations</a>
+          <a href="#features" class="font-body text-body-sm text-light-on-surface-variant hover:text-charcoal-brown">Analytics</a>
+        </div>
+
+        <div class="flex flex-col gap-2.5">
+          <h3 class="font-label text-label-md text-charcoal-brown">Solutions</h3>
+          <a href="#benefits" class="font-body text-body-sm text-light-on-surface-variant hover:text-charcoal-brown">Startups</a>
+          <a href="#benefits" class="font-body text-body-sm text-light-on-surface-variant hover:text-charcoal-brown">SMEs</a>
+          <a href="#benefits" class="font-body text-body-sm text-light-on-surface-variant hover:text-charcoal-brown">Agencies</a>
+          <a href="#benefits" class="font-body text-body-sm text-light-on-surface-variant hover:text-charcoal-brown">E-commerce</a>
+        </div>
+
+        <div class="flex flex-col gap-2.5">
+          <h3 class="font-label text-label-md text-charcoal-brown">Resources</h3>
+          <a href="#" class="font-body text-body-sm text-light-on-surface-variant hover:text-charcoal-brown">Documentation</a>
+          <a href="#" class="font-body text-body-sm text-light-on-surface-variant hover:text-charcoal-brown">API Reference</a>
+          <a href="#" class="font-body text-body-sm text-light-on-surface-variant hover:text-charcoal-brown">Guides</a>
+          <a href="#" class="font-body text-body-sm text-light-on-surface-variant hover:text-charcoal-brown">System Status</a>
+        </div>
+
+        <div class="flex flex-col gap-2.5">
+          <h3 class="font-label text-label-md text-charcoal-brown">Company</h3>
+          <a href="#" class="font-body text-body-sm text-light-on-surface-variant hover:text-charcoal-brown">About</a>
+          <a href="#" class="font-body text-body-sm text-light-on-surface-variant hover:text-charcoal-brown">Careers</a>
+          <a href="#" class="font-body text-body-sm text-light-on-surface-variant hover:text-charcoal-brown">Press</a>
+          <a href="#" class="font-body text-body-sm text-light-on-surface-variant hover:text-charcoal-brown">Contact</a>
+        </div>
+
+        <div class="flex flex-col gap-2.5">
+          <h3 class="font-label text-label-md text-charcoal-brown">Legal &amp; Social</h3>
+          <a href="#" class="font-body text-body-sm text-light-on-surface-variant hover:text-charcoal-brown">Privacy Policy</a>
+          <a href="#" class="font-body text-body-sm text-light-on-surface-variant hover:text-charcoal-brown">Terms of Service</a>
+          <a href="#" class="font-body text-body-sm text-light-on-surface-variant hover:text-charcoal-brown">LinkedIn</a>
+          <a href="#" class="font-body text-body-sm text-light-on-surface-variant hover:text-charcoal-brown">X / Twitter</a>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="font-body text-body-sm text-light-on-surface-variant">© 2026 Snapit Inc. All rights reserved.</p>
+        <p class="font-body text-body-sm text-light-on-surface-variant">Crafted for modern operations.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (mobileBtn && mobileMenu) {
+      mobileBtn.addEventListener('click', () => {
+        const isHidden = mobileMenu.classList.toggle('hidden');
+        mobileBtn.setAttribute('aria-expanded', String(!isHidden));
+      });
+    }
+  </script>
+
+
+</body></html>

@@ -1,0 +1,524 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Overview — Snapit</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="7d7bcde4ae0c0604===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'olive-green': '#4C4529',
+        'olive-hover': '#363016',
+        'olive-tint': '#EEE2BC',
+        'olive-soft': '#FDF0CA',
+        'deep-burgundy': '#4E1C1D',
+        'burgundy-hover': '#380B0E',
+        'burgundy-tint': '#FFDAD8',
+        'burgundy-soft': '#FFEDEB',
+        'warm-cream': '#D0C2AB',
+        'soft-ivory': '#F5F0E6',
+        'charcoal-brown': '#302B23',
+        'warm-border': '#E5DAC8',
+        'muted-text': '#777064',
+        'white': '#FFFFFF',
+        'success': '#4C4529',
+        'on-success': '#FFFFFF',
+        'warning': '#807757',
+        'on-warning': '#070707',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#4C4529',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EEE2BC',
+        'light-on-primary-container': '#211B04',
+        'light-secondary': '#4E1C1D',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEDEB',
+        'light-on-secondary-container': '#380B0E',
+        'light-surface': '#F5F0E6',
+        'light-surface-container-low': '#FAEFE3',
+        'light-surface-container': '#FFFFFF',
+        'light-surface-container-high': '#EBE1D5',
+        'light-surface-warm': '#D0C2AB',
+        'light-on-surface': '#302B23',
+        'light-on-surface-variant': '#645D54',
+        'light-outline': '#E5DAC8',
+        'light-outline-strong': '#CEC5B9',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.1px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.6px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-soft-ivory text-charcoal-brown font-body antialiased min-h-screen flex">
+
+  <!-- Desktop Left Sidebar -->
+  <aside id="app-sidebar" class="w-[240px] shrink-0 bg-white border-r border-warm-border min-h-screen hidden lg:flex flex-col justify-between">
+    <div class="p-4 flex flex-col gap-5">
+      <!-- Brand + Workspace Selector -->
+      <div class="flex flex-col gap-3">
+        <a href="../landing-page/LandingPage.html" class="flex items-center gap-2.5 px-2 pt-1">
+          <span class="w-7 h-7 rounded bg-olive-green text-white inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">layers</span>
+          </span>
+          <span class="font-headline text-headline-sm text-charcoal-brown">Snapit</span>
+        </a>
+        <div class="relative">
+          <button id="workspace-btn" type="button" class="w-full flex items-center justify-between gap-2 px-3 py-2 rounded border border-warm-border bg-soft-ivory hover:bg-light-surface-container-high transition-colors duration-state-change">
+            <span class="flex items-center gap-2 min-w-0">
+              <span class="w-5 h-5 rounded bg-deep-burgundy text-white inline-flex items-center justify-center font-label text-label-md shrink-0">N</span>
+              <span class="font-label text-label-md text-charcoal-brown truncate">Northwind Co.</span>
+            </span>
+            <span class="material-symbols-outlined text-[16px] text-light-on-surface-variant" aria-hidden="true">unfold_more</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Primary Sidebar Nav -->
+      <nav aria-label="Workspace" class="flex flex-col gap-1">
+        <a href="../main-dashboard/MainDashboard.html" class="flex items-center gap-2.5 px-3 py-2 rounded bg-olive-tint text-light-on-primary-container font-label text-label-lg">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">dashboard</span>
+          <span>Overview</span>
+        </a>
+        <a href="../crm-workspace/CRMWorkspace.html" class="flex items-center gap-2.5 px-3 py-2 rounded text-light-on-surface-variant hover:bg-soft-ivory hover:text-charcoal-brown font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">contacts</span>
+          <span>CRM</span>
+        </a>
+        <a href="../crm-workspace/CRMWorkspace.html?tab=leads" class="flex items-center gap-2.5 px-3 py-2 rounded text-light-on-surface-variant hover:bg-soft-ivory hover:text-charcoal-brown font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">person_search</span>
+          <span>Leads</span>
+        </a>
+        <a href="../crm-workspace/CRMWorkspace.html?tab=customers" class="flex items-center gap-2.5 px-3 py-2 rounded text-light-on-surface-variant hover:bg-soft-ivory hover:text-charcoal-brown font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">group</span>
+          <span>Customers</span>
+        </a>
+        <a href="../crm-workspace/CRMWorkspace.html?tab=pipeline" class="flex items-center gap-2.5 px-3 py-2 rounded text-light-on-surface-variant hover:bg-soft-ivory hover:text-charcoal-brown font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">view_kanban</span>
+          <span>Sales Pipeline</span>
+        </a>
+        <a href="#tasks-section" class="flex items-center gap-2.5 px-3 py-2 rounded text-light-on-surface-variant hover:bg-soft-ivory hover:text-charcoal-brown font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">task_alt</span>
+          <span>Tasks</span>
+        </a>
+        <a href="../automation-analytics/AutomationAnalytics.html?tab=automations" class="flex items-center gap-2.5 px-3 py-2 rounded text-light-on-surface-variant hover:bg-soft-ivory hover:text-charcoal-brown font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">account_tree</span>
+          <span>Automations</span>
+        </a>
+        <a href="../automation-analytics/AutomationAnalytics.html?tab=analytics" class="flex items-center gap-2.5 px-3 py-2 rounded text-light-on-surface-variant hover:bg-soft-ivory hover:text-charcoal-brown font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">monitoring</span>
+          <span>Analytics</span>
+        </a>
+        <a href="#invoices-section" class="flex items-center gap-2.5 px-3 py-2 rounded text-light-on-surface-variant hover:bg-soft-ivory hover:text-charcoal-brown font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">receipt_long</span>
+          <span>Invoices</span>
+        </a>
+        <a href="../business-onboarding/BusinessOnboarding.html" class="flex items-center gap-2.5 px-3 py-2 rounded text-light-on-surface-variant hover:bg-soft-ivory hover:text-charcoal-brown font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">settings</span>
+          <span>Settings</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="p-4 border-t border-warm-border">
+      <div class="p-3 rounded-lg bg-soft-ivory border border-warm-border">
+        <p class="font-label text-label-md text-charcoal-brown">Growth Plan</p>
+        <p class="font-body text-body-sm text-light-on-surface-variant mt-0.5 tabular-nums">1,284 / 2,500 contacts</p>
+        <div class="w-full h-1.5 rounded-full bg-warm-border mt-2 overflow-hidden">
+          <div class="w-1/2 h-full bg-olive-green rounded-full"></div>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Mobile Sidebar Drawer -->
+  <div id="mobile-drawer" class="fixed inset-0 z-40 hidden lg:hidden">
+    <div id="mobile-drawer-backdrop" class="fixed inset-0 bg-charcoal-brown/40"></div>
+    <div class="relative w-[240px] max-w-[80vw] bg-white min-h-screen border-r border-warm-border p-4 flex flex-col gap-4 z-50">
+      <div class="flex items-center justify-between">
+        <span class="font-headline text-headline-sm text-charcoal-brown">Snapit</span>
+        <button id="close-drawer-btn" type="button" aria-label="Close navigation" class="p-1.5 rounded border border-warm-border">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <nav class="flex flex-col gap-1">
+        <a href="../main-dashboard/MainDashboard.html" class="px-3 py-2 rounded bg-olive-tint text-light-on-primary-container font-label text-label-lg">Overview</a>
+        <a href="../crm-workspace/CRMWorkspace.html" class="px-3 py-2 rounded text-charcoal-brown font-label text-label-lg">CRM &amp; Leads</a>
+        <a href="../crm-workspace/CRMWorkspace.html?tab=pipeline" class="px-3 py-2 rounded text-charcoal-brown font-label text-label-lg">Sales Pipeline</a>
+        <a href="../automation-analytics/AutomationAnalytics.html?tab=automations" class="px-3 py-2 rounded text-charcoal-brown font-label text-label-lg">Automations</a>
+        <a href="../automation-analytics/AutomationAnalytics.html?tab=analytics" class="px-3 py-2 rounded text-charcoal-brown font-label text-label-lg">Analytics</a>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Main Column -->
+  <div class="flex-1 min-w-0 flex flex-col">
+    <!-- Top Utility Bar -->
+    <header class="h-16 bg-white border-b border-warm-border px-6 flex items-center justify-between gap-4 sticky top-0 z-20">
+      <div class="flex items-center gap-3 flex-1 max-w-md">
+        <button id="open-drawer-btn" type="button" aria-label="Open navigation" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded border border-warm-border text-charcoal-brown">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+        </button>
+        <div class="relative flex-1">
+          <span class="material-symbols-outlined text-[18px] text-muted-text absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+          <input type="search" placeholder="Search leads, customers, or workflows..." class="w-full rounded border border-warm-border bg-soft-ivory pl-9 pr-3 py-1.5 text-body-sm text-charcoal-brown placeholder:text-muted-text focus:bg-white focus:border-olive-green focus:ring-1 focus:ring-olive-green focus:outline-none">
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2.5">
+        <button type="button" aria-label="Notifications" class="relative inline-flex items-center justify-center w-9 h-9 rounded border border-warm-border bg-white text-charcoal-brown hover:bg-soft-ivory transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">notifications</span>
+          <span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-deep-burgundy"></span>
+        </button>
+        <button type="button" aria-label="Help center" class="hidden sm:inline-flex items-center justify-center w-9 h-9 rounded border border-warm-border bg-white text-charcoal-brown hover:bg-soft-ivory transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">help</span>
+        </button>
+        <div class="relative">
+          <button id="profile-btn" type="button" class="inline-flex items-center gap-2 pl-2 pr-2.5 py-1 rounded border border-warm-border bg-white hover:bg-soft-ivory transition-colors duration-state-change">
+            <span class="w-7 h-7 rounded-full bg-olive-green text-white inline-flex items-center justify-center font-label text-label-md">CM</span>
+            <span class="hidden sm:inline font-label text-label-md text-charcoal-brown">Claire Mercer</span>
+            <span class="material-symbols-outlined text-[16px] text-light-on-surface-variant" aria-hidden="true">expand_more</span>
+          </button>
+          <div id="profile-menu" class="hidden absolute right-0 mt-2 w-48 bg-white rounded-lg border border-warm-border shadow-md py-1.5 z-30">
+            <a href="../business-onboarding/BusinessOnboarding.html" class="block px-4 py-2 font-body text-body-sm text-charcoal-brown hover:bg-soft-ivory">Workspace Settings</a>
+            <a href="../auth-login-register/LoginRegister.html?mode=login" class="block px-4 py-2 font-body text-body-sm text-deep-burgundy hover:bg-soft-ivory">Sign Out</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Dashboard Content -->
+    <main class="flex-1 p-6 md:p-8 max-w-[1400px] w-full mx-auto flex flex-col gap-6">
+      <!-- Welcome + Quick Actions -->
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div>
+          <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Thursday, December 10</p>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-charcoal-brown">Good morning, Welcome to Snapit.</h1>
+        </div>
+        <div class="flex flex-wrap items-center gap-2.5">
+          <a href="../crm-workspace/CRMWorkspace.html?tab=leads" class="inline-flex items-center gap-1.5 px-4 py-2 rounded bg-olive-green text-white hover:bg-olive-hover font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+            <span>Add New Lead</span>
+          </a>
+          <a href="../automation-analytics/AutomationAnalytics.html?tab=automations" class="inline-flex items-center gap-1.5 px-4 py-2 rounded bg-white border border-warm-border text-charcoal-brown hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">account_tree</span>
+            <span>New Automation</span>
+          </a>
+          <a href="../automation-analytics/AutomationAnalytics.html?tab=analytics" class="inline-flex items-center gap-1.5 px-4 py-2 rounded bg-deep-burgundy text-white hover:bg-burgundy-hover font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">download</span>
+            <span>Reports</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- 4 Compact KPI Cards -->
+      <section class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
+        <a href="../automation-analytics/AutomationAnalytics.html?tab=analytics" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-white rounded-lg border border-warm-border p-5 hover:border-olive-green transition-colors duration-state-change flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Total Revenue</span>
+            <span class="material-symbols-outlined text-[20px] text-olive-green" aria-hidden="true">payments</span>
+          </div>
+          <div class="flex items-baseline justify-between gap-2">
+            <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-charcoal-brown tabular-nums">$148,920</span>
+            <span class="px-2 py-0.5 rounded-full bg-olive-tint text-light-on-primary-container font-label text-label-md tabular-nums">+14.2%</span>
+          </div>
+        </a>
+
+        <a href="../crm-workspace/CRMWorkspace.html?tab=leads" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-white rounded-lg border border-warm-border p-5 hover:border-olive-green transition-colors duration-state-change flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Active Leads</span>
+            <span class="material-symbols-outlined text-[20px] text-olive-green" aria-hidden="true">person_search</span>
+          </div>
+          <div class="flex items-baseline justify-between gap-2">
+            <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-charcoal-brown tabular-nums">142</span>
+            <span class="px-2 py-0.5 rounded-full bg-olive-tint text-light-on-primary-container font-label text-label-md tabular-nums">+18 wk</span>
+          </div>
+        </a>
+
+        <a href="../crm-workspace/CRMWorkspace.html?tab=customers" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-white rounded-lg border border-warm-border p-5 hover:border-olive-green transition-colors duration-state-change flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Total Customers</span>
+            <span class="material-symbols-outlined text-[20px] text-olive-green" aria-hidden="true">group</span>
+          </div>
+          <div class="flex items-baseline justify-between gap-2">
+            <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-charcoal-brown tabular-nums">1,284</span>
+            <span class="px-2 py-0.5 rounded-full bg-olive-tint text-light-on-primary-container font-label text-label-md tabular-nums">+6.4%</span>
+          </div>
+        </a>
+
+        <a href="../crm-workspace/CRMWorkspace.html?tab=pipeline" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-white rounded-lg border border-warm-border p-5 hover:border-deep-burgundy transition-colors duration-state-change flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Conversion Rate</span>
+            <span class="material-symbols-outlined text-[20px] text-deep-burgundy" aria-hidden="true">conversion_path</span>
+          </div>
+          <div class="flex items-baseline justify-between gap-2">
+            <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-charcoal-brown tabular-nums">28.4%</span>
+            <span class="px-2 py-0.5 rounded-full bg-burgundy-soft text-light-on-secondary-container font-label text-label-md tabular-nums">+3.1%</span>
+          </div>
+        </a>
+      </section>
+
+      <!-- Revenue Performance Chart & Sales Overview -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-8 bg-white rounded-lg border border-warm-border p-6 flex flex-col gap-4">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-charcoal-brown">Revenue Performance</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Monthly recurring revenue vs. prior quarter</p>
+            </div>
+            <div class="flex items-center gap-4 font-label text-label-md text-light-on-surface-variant">
+              <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-olive-green"></span>2026 Actual</span>
+              <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-deep-burgundy"></span>Target</span>
+            </div>
+          </div>
+          <div class="bg-soft-ivory rounded-lg border border-warm-border p-4">
+            <svg viewBox="0 0 640 200" class="w-full h-48" aria-label="Monthly revenue bar and trend chart">
+              <line x1="20" y1="30" x2="620" y2="30" stroke="#E5DAC8" stroke-dasharray="3 3"></line>
+              <line x1="20" y1="80" x2="620" y2="80" stroke="#E5DAC8" stroke-dasharray="3 3"></line>
+              <line x1="20" y1="130" x2="620" y2="130" stroke="#E5DAC8" stroke-dasharray="3 3"></line>
+              <line x1="20" y1="175" x2="620" y2="175" stroke="#E5DAC8"></line>
+
+              <!-- Bars (Olive Green) -->
+              <rect x="44" y="108" width="26" height="67" rx="4" fill="#4C4529"></rect>
+              <rect x="134" y="96" width="26" height="79" rx="4" fill="#4C4529"></rect>
+              <rect x="224" y="84" width="26" height="91" rx="4" fill="#4C4529"></rect>
+              <rect x="314" y="68" width="26" height="107" rx="4" fill="#4C4529"></rect>
+              <rect x="404" y="54" width="26" height="121" rx="4" fill="#4C4529"></rect>
+              <rect x="494" y="42" width="26" height="133" rx="4" fill="#4C4529"></rect>
+              <rect x="574" y="28" width="26" height="147" rx="4" fill="#4C4529"></rect>
+
+              <!-- Comparison Trend (Deep Burgundy) -->
+              <path d="M57 120 L147 112 L237 104 L327 92 L417 82 L507 68 L587 56" fill="none" stroke="#4E1C1D" stroke-width="2.5" stroke-linecap="round"></path>
+              <circle cx="587" cy="56" r="4" fill="#4E1C1D"></circle>
+
+              <text x="46" y="192" fill="#645D54" font-size="11" font-family="Inter">Jun</text>
+              <text x="136" y="192" fill="#645D54" font-size="11" font-family="Inter">Jul</text>
+              <text x="226" y="192" fill="#645D54" font-size="11" font-family="Inter">Aug</text>
+              <text x="316" y="192" fill="#645D54" font-size="11" font-family="Inter">Sep</text>
+              <text x="406" y="192" fill="#645D54" font-size="11" font-family="Inter">Oct</text>
+              <text x="496" y="192" fill="#645D54" font-size="11" font-family="Inter">Nov</text>
+              <text x="576" y="192" fill="#645D54" font-size="11" font-family="Inter">Dec</text>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Sales Overview -->
+        <div class="lg:col-span-4 bg-white rounded-lg border border-warm-border p-6 flex flex-col justify-between gap-4">
+          <div class="flex items-center justify-between">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-charcoal-brown">Sales Overview</h2>
+            <a href="../crm-workspace/CRMWorkspace.html?tab=pipeline" class="font-label text-label-md text-olive-green hover:underline">Open Pipeline</a>
+          </div>
+          <div class="flex flex-col gap-4">
+            <div class="flex flex-col gap-1.5">
+              <div class="flex justify-between font-label text-label-md">
+                <span class="text-charcoal-brown">Qualified</span>
+                <span class="text-light-on-surface-variant tabular-nums">$124,000 (14 deals)</span>
+              </div>
+              <div class="h-2 rounded-full bg-soft-ivory overflow-hidden"><div class="h-full w-4/5 bg-olive-green rounded-full"></div></div>
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <div class="flex justify-between font-label text-label-md">
+                <span class="text-charcoal-brown">Proposal Sent</span>
+                <span class="text-light-on-surface-variant tabular-nums">$88,500 (9 deals)</span>
+              </div>
+              <div class="h-2 rounded-full bg-soft-ivory overflow-hidden"><div class="h-full w-3/5 bg-olive-green rounded-full"></div></div>
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <div class="flex justify-between font-label text-label-md">
+                <span class="text-charcoal-brown">Negotiation</span>
+                <span class="text-light-on-surface-variant tabular-nums">$64,200 (6 deals)</span>
+              </div>
+              <div class="h-2 rounded-full bg-soft-ivory overflow-hidden"><div class="h-full w-2/5 bg-deep-burgundy rounded-full"></div></div>
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <div class="flex justify-between font-label text-label-md">
+                <span class="text-charcoal-brown">Closed Won (Dec)</span>
+                <span class="text-light-on-surface-variant tabular-nums">$52,800 (8 deals)</span>
+              </div>
+              <div class="h-2 rounded-full bg-soft-ivory overflow-hidden"><div class="h-full w-1/3 bg-olive-green rounded-full"></div></div>
+            </div>
+          </div>
+          <div id="invoices-section" class="pt-4 border-t border-warm-border flex items-center justify-between">
+            <span class="font-body text-body-sm text-light-on-surface-variant">Outstanding Invoices</span>
+            <span class="font-title text-title-md text-deep-burgundy tabular-nums">$18,450</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Recent Leads, Upcoming Tasks, Recent Activities -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Recent Leads -->
+        <div class="lg:col-span-5 bg-white rounded-lg border border-warm-border p-6 flex flex-col gap-4">
+          <div class="flex items-center justify-between">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-charcoal-brown">Recent Leads</h2>
+            <a href="../crm-workspace/CRMWorkspace.html?tab=leads" class="font-label text-label-md text-olive-green hover:underline">View All</a>
+          </div>
+          <div class="divide-y divide-warm-border">
+            <a href="../crm-workspace/CRMWorkspace.html?tab=customers" class="py-3 flex items-center justify-between gap-3 hover:bg-soft-ivory px-2 -mx-2 rounded transition-colors duration-state-change">
+              <div>
+                <p class="font-body text-body-md font-medium text-charcoal-brown">Elena Rostova</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Kestrel Logistics · Organic Search</p>
+              </div>
+              <span class="px-2.5 py-0.5 rounded-full bg-olive-tint text-light-on-primary-container font-label text-label-md">Qualified</span>
+            </a>
+            <a href="../crm-workspace/CRMWorkspace.html?tab=customers" class="py-3 flex items-center justify-between gap-3 hover:bg-soft-ivory px-2 -mx-2 rounded transition-colors duration-state-change">
+              <div>
+                <p class="font-body text-body-md font-medium text-charcoal-brown">Marcus Vance</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Vance Advisory · Partner Referral</p>
+              </div>
+              <span class="px-2.5 py-0.5 rounded-full bg-burgundy-soft text-light-on-secondary-container font-label text-label-md">Proposal</span>
+            </a>
+            <a href="../crm-workspace/CRMWorkspace.html?tab=customers" class="py-3 flex items-center justify-between gap-3 hover:bg-soft-ivory px-2 -mx-2 rounded transition-colors duration-state-change">
+              <div>
+                <p class="font-body text-body-md font-medium text-charcoal-brown">Sora Takahashi</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Atelier Solis · Direct</p>
+              </div>
+              <span class="px-2.5 py-0.5 rounded-full bg-light-surface-container-high text-charcoal-brown font-label text-label-md">Contacted</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Upcoming Tasks -->
+        <div id="tasks-section" class="lg:col-span-4 bg-white rounded-lg border border-warm-border p-6 flex flex-col gap-4">
+          <div class="flex items-center justify-between">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-charcoal-brown">Upcoming Tasks</h2>
+            <span class="font-label text-label-md text-light-on-surface-variant tabular-nums">3 due today</span>
+          </div>
+          <div class="flex flex-col gap-3">
+            <label class="flex items-start gap-3 p-3 rounded-lg border border-warm-border bg-soft-ivory cursor-pointer">
+              <input type="checkbox" class="mt-0.5 rounded border-warm-border text-olive-green focus:ring-olive-green">
+              <div class="flex-1 min-w-0">
+                <p class="font-body text-body-sm font-medium text-charcoal-brown">Send revised contract to Kestrel</p>
+                <p class="font-label text-label-md text-deep-burgundy mt-0.5 tabular-nums">Today, 2:00 PM</p>
+              </div>
+            </label>
+            <label class="flex items-start gap-3 p-3 rounded-lg border border-warm-border bg-soft-ivory cursor-pointer">
+              <input type="checkbox" class="mt-0.5 rounded border-warm-border text-olive-green focus:ring-olive-green">
+              <div class="flex-1 min-w-0">
+                <p class="font-body text-body-sm font-medium text-charcoal-brown text-balance">Q4 renewal check-in with Atelier Solis</p>
+                <p class="font-label text-label-md text-light-on-surface-variant mt-0.5 tabular-nums">Today, 4:30 PM</p>
+              </div>
+            </label>
+            <label class="flex items-start gap-3 p-3 rounded-lg border border-warm-border bg-soft-ivory cursor-pointer">
+              <input type="checkbox" checked class="mt-0.5 rounded border-warm-border text-olive-green focus:ring-olive-green">
+              <div class="flex-1 min-w-0">
+                <p class="font-body text-body-sm font-medium text-light-on-surface-variant line-through text-balance">Approve December invoice batch</p>
+                <p class="font-label text-label-md text-light-on-surface-variant mt-0.5">Completed</p>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <!-- Recent Activities -->
+        <div class="lg:col-span-3 bg-white rounded-lg border border-warm-border p-6 flex flex-col gap-4">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-charcoal-brown">Recent Activities</h2>
+          <div class="flex flex-col gap-4">
+            <div class="flex items-center gap-3">
+              <span class="w-2 h-2 rounded-full bg-olive-green shrink-0"></span>
+              <div>
+                <p class="font-body text-body-sm text-charcoal-brown">Workflow <span class="font-medium">New Lead Welcome</span> triggered for Elena Rostova.</p>
+                <p class="font-label text-label-md text-light-on-surface-variant mt-0.5 tabular-nums">14 mins ago</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="w-2 h-2 rounded-full bg-deep-burgundy shrink-0"></span>
+              <div>
+                <p class="font-body text-body-sm text-charcoal-brown">Invoice #INV-1048 paid by <span class="font-medium">Harbor &amp; Pine</span> ($6,400).</p>
+                <p class="font-label text-label-md text-light-on-surface-variant mt-0.5 tabular-nums">1 hour ago</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="w-2 h-2 rounded-full bg-olive-green shrink-0"></span>
+              <div>
+                <p class="font-body text-body-sm text-charcoal-brown">David Chen moved <span class="font-medium">Vance Advisory</span> to Proposal.</p>
+                <p class="font-label text-label-md text-light-on-surface-variant mt-0.5 tabular-nums">3 hours ago</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const openDrawer = document.getElementById('open-drawer-btn');
+    const closeDrawer = document.getElementById('close-drawer-btn');
+    const drawer = document.getElementById('mobile-drawer');
+    const backdrop = document.getElementById('mobile-drawer-backdrop');
+    if (openDrawer) openDrawer.addEventListener('click', () => drawer.classList.remove('hidden'));
+    if (closeDrawer) closeDrawer.addEventListener('click', () => drawer.classList.add('hidden'));
+    if (backdrop) backdrop.addEventListener('click', () => drawer.classList.add('hidden'));
+
+    const profileBtn = document.getElementById('profile-btn');
+    const profileMenu = document.getElementById('profile-menu');
+    if (profileBtn && profileMenu) {
+      profileBtn.addEventListener('click', () => profileMenu.classList.toggle('hidden'));
+    }
+  </script>
+
+
+</body></html>

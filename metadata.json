@@ -1,0 +1,8 @@
+{
+  "name": "Snapit",
+  "description": "Business, made effortless. Unified CRM, sales pipeline, workflow automation, and business analytics platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,525 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Automation &amp; Analytics — Snapit</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="7d7bcde4ae0c0604===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'olive-green': '#4C4529',
+        'olive-hover': '#363016',
+        'olive-tint': '#EEE2BC',
+        'olive-soft': '#FDF0CA',
+        'deep-burgundy': '#4E1C1D',
+        'burgundy-hover': '#380B0E',
+        'burgundy-tint': '#FFDAD8',
+        'burgundy-soft': '#FFEDEB',
+        'warm-cream': '#D0C2AB',
+        'soft-ivory': '#F5F0E6',
+        'charcoal-brown': '#302B23',
+        'warm-border': '#E5DAC8',
+        'muted-text': '#777064',
+        'white': '#FFFFFF',
+        'success': '#4C4529',
+        'on-success': '#FFFFFF',
+        'warning': '#807757',
+        'on-warning': '#070707',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#4C4529',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EEE2BC',
+        'light-on-primary-container': '#211B04',
+        'light-secondary': '#4E1C1D',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEDEB',
+        'light-on-secondary-container': '#380B0E',
+        'light-surface': '#F5F0E6',
+        'light-surface-container-low': '#FAEFE3',
+        'light-surface-container': '#FFFFFF',
+        'light-surface-container-high': '#EBE1D5',
+        'light-surface-warm': '#D0C2AB',
+        'light-on-surface': '#302B23',
+        'light-on-surface-variant': '#645D54',
+        'light-outline': '#E5DAC8',
+        'light-outline-strong': '#CEC5B9',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.1px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.6px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-soft-ivory text-charcoal-brown font-body antialiased min-h-screen flex">
+
+  <!-- Desktop Left Sidebar (Identical App Shell) -->
+  <aside class="w-[240px] shrink-0 bg-white border-r border-warm-border min-h-screen hidden lg:flex flex-col justify-between">
+    <div class="p-4 flex flex-col gap-5">
+      <div class="flex flex-col gap-3">
+        <a href="../landing-page/LandingPage.html" class="flex items-center gap-2.5 px-2 pt-1">
+          <span class="w-7 h-7 rounded bg-olive-green text-white inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">layers</span>
+          </span>
+          <span class="font-headline text-headline-sm text-charcoal-brown">Snapit</span>
+        </a>
+        <button type="button" class="w-full flex items-center justify-between gap-2 px-3 py-2 rounded border border-warm-border bg-soft-ivory hover:bg-light-surface-container-high transition-colors duration-state-change">
+          <span class="flex items-center gap-2 min-w-0">
+            <span class="w-5 h-5 rounded bg-deep-burgundy text-white inline-flex items-center justify-center font-label text-label-md shrink-0">N</span>
+            <span class="font-label text-label-md text-charcoal-brown truncate">Northwind Co.</span>
+          </span>
+          <span class="material-symbols-outlined text-[16px] text-light-on-surface-variant" aria-hidden="true">unfold_more</span>
+        </button>
+      </div>
+
+      <nav aria-label="Workspace" class="flex flex-col gap-1">
+        <a href="../main-dashboard/MainDashboard.html" class="flex items-center gap-2.5 px-3 py-2 rounded text-light-on-surface-variant hover:bg-soft-ivory hover:text-charcoal-brown font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">dashboard</span>
+          <span>Overview</span>
+        </a>
+        <a href="../crm-workspace/CRMWorkspace.html" class="flex items-center gap-2.5 px-3 py-2 rounded text-light-on-surface-variant hover:bg-soft-ivory hover:text-charcoal-brown font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">contacts</span>
+          <span>CRM</span>
+        </a>
+        <a href="../crm-workspace/CRMWorkspace.html?tab=leads" class="flex items-center gap-2.5 px-3 py-2 rounded text-light-on-surface-variant hover:bg-soft-ivory hover:text-charcoal-brown font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">person_search</span>
+          <span>Leads</span>
+        </a>
+        <a href="../crm-workspace/CRMWorkspace.html?tab=customers" class="flex items-center gap-2.5 px-3 py-2 rounded text-light-on-surface-variant hover:bg-soft-ivory hover:text-charcoal-brown font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">group</span>
+          <span>Customers</span>
+        </a>
+        <a href="../crm-workspace/CRMWorkspace.html?tab=pipeline" class="flex items-center gap-2.5 px-3 py-2 rounded text-light-on-surface-variant hover:bg-soft-ivory hover:text-charcoal-brown font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">view_kanban</span>
+          <span>Sales Pipeline</span>
+        </a>
+        <a href="../main-dashboard/MainDashboard.html#tasks-section" class="flex items-center gap-2.5 px-3 py-2 rounded text-light-on-surface-variant hover:bg-soft-ivory hover:text-charcoal-brown font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">task_alt</span>
+          <span>Tasks</span>
+        </a>
+        <a href="../automation-analytics/AutomationAnalytics.html?tab=automations" class="flex items-center gap-2.5 px-3 py-2 rounded bg-olive-tint text-light-on-primary-container font-label text-label-lg">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">account_tree</span>
+          <span>Automations</span>
+        </a>
+        <a href="../automation-analytics/AutomationAnalytics.html?tab=analytics" class="flex items-center gap-2.5 px-3 py-2 rounded text-light-on-surface-variant hover:bg-soft-ivory hover:text-charcoal-brown font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">monitoring</span>
+          <span>Analytics</span>
+        </a>
+        <a href="../main-dashboard/MainDashboard.html#invoices-section" class="flex items-center gap-2.5 px-3 py-2 rounded text-light-on-surface-variant hover:bg-soft-ivory hover:text-charcoal-brown font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">receipt_long</span>
+          <span>Invoices</span>
+        </a>
+        <a href="../business-onboarding/BusinessOnboarding.html" class="flex items-center gap-2.5 px-3 py-2 rounded text-light-on-surface-variant hover:bg-soft-ivory hover:text-charcoal-brown font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">settings</span>
+          <span>Settings</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="p-4 border-t border-warm-border">
+      <div class="p-3 rounded-lg bg-soft-ivory border border-warm-border">
+        <p class="font-label text-label-md text-charcoal-brown">Growth Plan</p>
+        <p class="font-body text-body-sm text-light-on-surface-variant mt-0.5 tabular-nums">1,284 / 2,500 contacts</p>
+        <div class="w-full h-1.5 rounded-full bg-warm-border mt-2 overflow-hidden">
+          <div class="w-1/2 h-full bg-olive-green rounded-full"></div>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Column -->
+  <div class="flex-1 min-w-0 flex flex-col">
+    <!-- Top Utility Bar -->
+    <header class="h-16 bg-white border-b border-warm-border px-6 flex items-center justify-between gap-4 sticky top-0 z-20">
+      <div class="flex items-center gap-3 flex-1 max-w-md">
+        <div class="relative flex-1">
+          <span class="material-symbols-outlined text-[18px] text-muted-text absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+          <input type="search" placeholder="Search leads, customers, or workflows..." class="w-full rounded border border-warm-border bg-soft-ivory pl-9 pr-3 py-1.5 text-body-sm text-charcoal-brown placeholder:text-muted-text focus:bg-white focus:border-olive-green focus:ring-1 focus:ring-olive-green focus:outline-none">
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2.5">
+        <button type="button" aria-label="Notifications" class="relative inline-flex items-center justify-center w-9 h-9 rounded border border-warm-border bg-white text-charcoal-brown hover:bg-soft-ivory transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">notifications</span>
+          <span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-deep-burgundy"></span>
+        </button>
+        <button type="button" aria-label="Help center" class="hidden sm:inline-flex items-center justify-center w-9 h-9 rounded border border-warm-border bg-white text-charcoal-brown hover:bg-soft-ivory transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">help</span>
+        </button>
+        <div class="inline-flex items-center gap-2 pl-2 pr-2.5 py-1 rounded border border-warm-border bg-white">
+          <span class="w-7 h-7 rounded-full bg-olive-green text-white inline-flex items-center justify-center font-label text-label-md">CM</span>
+          <span class="hidden sm:inline font-label text-label-md text-charcoal-brown">Claire Mercer</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 p-6 md:p-8 max-w-[1400px] w-full mx-auto flex flex-col gap-6">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-charcoal-brown">Automation &amp; Analytics</h1>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Build rule-based workflows and track business performance.</p>
+        </div>
+
+        <div class="inline-grid grid-cols-2 p-1 rounded-lg bg-white border border-warm-border self-start">
+          <button type="button" data-aa-tab="automations" class="aa-tab px-4 py-1.5 rounded font-label text-label-md bg-olive-green text-white transition-colors duration-state-change">Workflow Builder</button>
+          <button type="button" data-aa-tab="analytics" class="aa-tab px-4 py-1.5 rounded font-label text-label-md text-light-on-surface-variant hover:text-charcoal-brown transition-colors duration-state-change">Analytics Dashboard</button>
+        </div>
+      </div>
+
+      <!-- MODULE A: WORKFLOW AUTOMATION BUILDER -->
+      <section id="view-automations" class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Left Sidebar: Workflows & Templates -->
+        <div class="lg:col-span-4 flex flex-col gap-4">
+          <button type="button" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded bg-olive-green text-white hover:bg-olive-hover font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+            <span>Create Automation</span>
+          </button>
+
+          <div class="bg-white rounded-lg border border-warm-border p-4 flex flex-col gap-3">
+            <h2 class="font-title text-title-md text-charcoal-brown">Active &amp; Draft Workflows</h2>
+            <div class="flex flex-col gap-2">
+              <div class="p-3 rounded-lg border-2 border-olive-green bg-olive-tint/30 flex items-center justify-between gap-2">
+                <div>
+                  <p class="font-label text-label-lg text-charcoal-brown">New Lead Welcome</p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Active · 1,284 runs</p>
+                </div>
+                <span class="px-2 py-0.5 rounded-full bg-olive-green text-white font-label text-label-sm">Active</span>
+              </div>
+              <div class="p-3 rounded-lg border border-warm-border bg-white flex items-center justify-between gap-2">
+                <div>
+                  <p class="font-label text-label-lg text-charcoal-brown">Invoice Overdue Reminder</p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Active · 412 runs</p>
+                </div>
+                <span class="px-2 py-0.5 rounded-full bg-olive-tint text-light-on-primary-container font-label text-label-sm">Active</span>
+              </div>
+              <div class="p-3 rounded-lg border border-warm-border bg-white flex items-center justify-between gap-2">
+                <div>
+                  <p class="font-label text-label-lg text-charcoal-brown">Q1 Renewal Check-in</p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">Draft · 3 steps</p>
+                </div>
+                <span class="px-2 py-0.5 rounded-full bg-light-surface-container-high text-charcoal-brown font-label text-label-sm">Draft</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-lg border border-warm-border p-4 flex flex-col gap-3">
+            <h2 class="font-title text-title-md text-charcoal-brown">Templates &amp; History</h2>
+            <div class="flex flex-col gap-2 font-body text-body-sm">
+              <div class="p-2.5 rounded bg-soft-ivory border border-warm-border flex items-center justify-between">
+                <span>Deal Won → Create Invoice</span>
+                <span class="font-label text-label-md text-olive-green">Use</span>
+              </div>
+              <div class="p-2.5 rounded bg-soft-ivory border border-warm-border flex items-center justify-between">
+                <span>Last Run: Elena Rostova</span>
+                <span class="font-label text-label-md text-light-on-surface-variant tabular-nums">14m ago</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Canvas: Visual Workflow Builder -->
+        <div class="lg:col-span-8 bg-white rounded-lg border border-warm-border p-6 flex flex-col gap-5">
+          <div class="flex flex-wrap items-center justify-between gap-4 pb-4 border-b border-warm-border">
+            <div>
+              <h2 class="font-headline text-headline-md text-charcoal-brown">New Lead Welcome Sequence</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Automatically routes, welcomes, and schedules follow-up for new leads.</p>
+            </div>
+            <div class="flex items-center gap-3">
+              <label class="inline-flex items-center gap-2 cursor-pointer">
+                <input id="workflow-toggle" type="checkbox" checked class="rounded border-warm-border text-olive-green focus:ring-olive-green">
+                <span id="workflow-status-text" class="font-label text-label-md text-olive-green">Active</span>
+              </label>
+              <button id="save-workflow-btn" type="button" class="px-4 py-2 rounded bg-olive-green text-white hover:bg-olive-hover font-label text-label-md transition-colors duration-state-change">Save Workflow</button>
+            </div>
+          </div>
+
+          <!-- Ivory Workflow Canvas -->
+          <div id="workflow-canvas" class="bg-soft-ivory rounded-lg border border-warm-border p-6 md:p-8 flex flex-col items-center gap-2">
+            <!-- Node 1: Trigger -->
+            <div class="w-full max-w-md bg-white rounded-lg border-2 border-olive-green p-4 shadow-sm flex items-center justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <span class="w-9 h-9 rounded bg-olive-green text-white inline-flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">bolt</span>
+                </span>
+                <div>
+                  <span class="font-label text-label-sm text-olive-green uppercase">Trigger</span>
+                  <p class="font-title text-title-md text-charcoal-brown">New Lead Created</p>
+                </div>
+              </div>
+              <span class="font-label text-label-md text-light-on-surface-variant">CRM</span>
+            </div>
+
+            <div class="w-0.5 h-6 bg-warm-cream"></div>
+
+            <!-- Node 2: Condition (Burgundy) -->
+            <div class="w-full max-w-md bg-white rounded-lg border-2 border-deep-burgundy p-4 shadow-sm flex items-center justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <span class="w-9 h-9 rounded bg-deep-burgundy text-white inline-flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">call_split</span>
+                </span>
+                <div>
+                  <span class="font-label text-label-sm text-deep-burgundy uppercase">Condition</span>
+                  <p class="font-title text-title-md text-charcoal-brown">Assign Sales Representative</p>
+                </div>
+              </div>
+              <span class="font-label text-label-md text-light-on-surface-variant">Round Robin</span>
+            </div>
+
+            <div class="w-0.5 h-6 bg-warm-cream"></div>
+
+            <!-- Node 3: Action -->
+            <div class="w-full max-w-md bg-white rounded-lg border border-olive-green p-4 shadow-sm flex items-center justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <span class="w-9 h-9 rounded bg-olive-tint text-olive-green inline-flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">mail</span>
+                </span>
+                <div>
+                  <span class="font-label text-label-sm text-olive-green uppercase">Action</span>
+                  <p class="font-title text-title-md text-charcoal-brown">Send Welcome Email</p>
+                </div>
+              </div>
+              <span class="font-label text-label-md text-light-on-surface-variant">Template #2</span>
+            </div>
+
+            <div class="w-0.5 h-6 bg-warm-cream"></div>
+
+            <!-- Node 4: Action -->
+            <div class="w-full max-w-md bg-white rounded-lg border border-olive-green p-4 shadow-sm flex items-center justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <span class="w-9 h-9 rounded bg-olive-tint text-olive-green inline-flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">task_alt</span>
+                </span>
+                <div>
+                  <span class="font-label text-label-sm text-olive-green uppercase">Action</span>
+                  <p class="font-title text-title-md text-charcoal-brown">Create Follow-up Task</p>
+                </div>
+              </div>
+              <span class="font-label text-label-md text-light-on-surface-variant">+24 hrs</span>
+            </div>
+
+            <div class="w-0.5 h-6 bg-warm-cream"></div>
+
+            <button id="add-step-btn" type="button" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-warm-border bg-white text-charcoal-brown hover:border-olive-green font-label text-label-md transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+              <span>Add Step</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- MODULE B: ANALYTICS DASHBOARD -->
+      <section id="view-analytics" class="hidden flex-col gap-6">
+        <div class="flex flex-wrap items-center justify-between gap-4 bg-white p-4 rounded-lg border border-warm-border">
+          <div class="flex items-center gap-3">
+            <span class="font-label text-label-md text-light-on-surface-variant">Date Range:</span>
+            <select class="rounded border border-warm-border bg-soft-ivory px-3 py-1.5 text-body-sm text-charcoal-brown focus:border-olive-green focus:ring-1 focus:ring-olive-green focus:outline-none">
+              <option selected>Last 30 Days</option>
+              <option>Last 90 Days</option>
+              <option>Year to Date (2026)</option>
+            </select>
+          </div>
+          <button id="download-report-btn" type="button" class="inline-flex items-center gap-2 px-4 py-2 rounded bg-deep-burgundy text-white hover:bg-burgundy-hover font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">download</span>
+            <span>Download Report</span>
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+          <!-- 1. Revenue Analytics -->
+          <div class="bg-white rounded-lg border border-warm-border p-6 flex flex-col gap-4">
+            <div class="flex items-start justify-between">
+              <div>
+                <h2 class="font-title text-title-md text-charcoal-brown">Revenue Analytics</h2>
+                <p class="font-headline text-headline-lg text-charcoal-brown mt-1 tabular-nums">$148,920</p>
+              </div>
+              <span class="px-2.5 py-0.5 rounded-full bg-olive-tint text-light-on-primary-container font-label text-label-md tabular-nums">+14.2%</span>
+            </div>
+            <svg viewBox="0 0 260 80" class="w-full h-20" aria-label="Revenue analytics chart">
+              <rect x="10" y="42" width="22" height="32" rx="3" fill="#4C4529"></rect>
+              <rect x="46" y="34" width="22" height="40" rx="3" fill="#4C4529"></rect>
+              <rect x="82" y="38" width="22" height="36" rx="3" fill="#4C4529"></rect>
+              <rect x="118" y="24" width="22" height="50" rx="3" fill="#4C4529"></rect>
+              <rect x="154" y="18" width="22" height="56" rx="3" fill="#4C4529"></rect>
+              <rect x="190" y="12" width="22" height="62" rx="3" fill="#4C4529"></rect>
+              <rect x="226" y="6" width="22" height="68" rx="3" fill="#4E1C1D"></rect>
+            </svg>
+          </div>
+
+          <!-- 2. Lead Conversion -->
+          <div class="bg-white rounded-lg border border-warm-border p-6 flex flex-col gap-4">
+            <div class="flex items-start justify-between">
+              <div>
+                <h2 class="font-title text-title-md text-charcoal-brown">Lead Conversion</h2>
+                <p class="font-headline text-headline-lg text-charcoal-brown mt-1 tabular-nums">28.4%</p>
+              </div>
+              <span class="px-2.5 py-0.5 rounded-full bg-olive-tint text-light-on-primary-container font-label text-label-md tabular-nums">+3.1%</span>
+            </div>
+            <div class="flex flex-col gap-2.5 pt-2">
+              <div class="flex justify-between font-body text-body-sm"><span>Lead → Qualified</span><span class="tabular-nums font-medium">64.0%</span></div>
+              <div class="h-2 rounded-full bg-soft-ivory"><div class="h-full w-2/3 bg-olive-green rounded-full"></div></div>
+              <div class="flex justify-between font-body text-body-sm"><span>Qualified → Won</span><span class="tabular-nums font-medium">44.3%</span></div>
+              <div class="h-2 rounded-full bg-soft-ivory"><div class="h-full w-5/12 bg-deep-burgundy rounded-full"></div></div>
+            </div>
+          </div>
+
+          <!-- 3. Sales Performance -->
+          <div class="bg-white rounded-lg border border-warm-border p-6 flex flex-col gap-4">
+            <div class="flex items-start justify-between">
+              <div>
+                <h2 class="font-title text-title-md text-charcoal-brown">Sales Performance</h2>
+                <p class="font-headline text-headline-lg text-charcoal-brown mt-1 tabular-nums">38 Deals Won</p>
+              </div>
+              <span class="px-2.5 py-0.5 rounded-full bg-burgundy-soft text-light-on-secondary-container font-label text-label-md tabular-nums">+9.8%</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Average deal size rose to <span class="text-charcoal-brown font-medium tabular-nums">$16,240</span> with an 18-day close cycle.</p>
+          </div>
+
+          <!-- 4. Customer Growth -->
+          <div class="bg-white rounded-lg border border-warm-border p-6 flex flex-col gap-4">
+            <div class="flex items-start justify-between">
+              <div>
+                <h2 class="font-title text-title-md text-charcoal-brown">Customer Growth</h2>
+                <p class="font-headline text-headline-lg text-charcoal-brown mt-1 tabular-nums">1,284</p>
+              </div>
+              <span class="px-2.5 py-0.5 rounded-full bg-olive-tint text-light-on-primary-container font-label text-label-md tabular-nums">+6.4%</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Net retention sits at <span class="text-charcoal-brown font-medium tabular-nums">108.2%</span> across annual accounts.</p>
+          </div>
+
+          <!-- 5. Team Performance -->
+          <div class="bg-white rounded-lg border border-warm-border p-6 flex flex-col gap-4">
+            <div class="flex items-start justify-between">
+              <div>
+                <h2 class="font-title text-title-md text-charcoal-brown">Team Performance</h2>
+                <p class="font-headline text-headline-lg text-charcoal-brown mt-1 tabular-nums">94.2% SLA</p>
+              </div>
+              <span class="px-2.5 py-0.5 rounded-full bg-olive-tint text-light-on-primary-container font-label text-label-md tabular-nums">+2.4%</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Median first response time is <span class="text-charcoal-brown font-medium tabular-nums">11 minutes</span>.</p>
+          </div>
+
+          <!-- 6. Task Completion -->
+          <div class="bg-white rounded-lg border border-warm-border p-6 flex flex-col gap-4">
+            <div class="flex items-start justify-between">
+              <div>
+                <h2 class="font-title text-title-md text-charcoal-brown">Task Completion</h2>
+                <p class="font-headline text-headline-lg text-charcoal-brown mt-1 tabular-nums">89.6%</p>
+              </div>
+              <span class="px-2.5 py-0.5 rounded-full bg-olive-tint text-light-on-primary-container font-label text-label-md tabular-nums">+4.5%</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant"><span class="text-charcoal-brown font-medium tabular-nums">312 of 348</span> scheduled follow-ups completed on time.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    let activeTab = params.get('tab') === 'analytics' ? 'analytics' : 'automations';
+
+    function switchTab(tab) {
+      activeTab = tab;
+      document.getElementById('view-automations').classList.toggle('hidden', tab !== 'automations');
+      document.getElementById('view-automations').classList.toggle('grid', tab === 'automations');
+      document.getElementById('view-analytics').classList.toggle('hidden', tab !== 'analytics');
+      document.getElementById('view-analytics').classList.toggle('flex', tab === 'analytics');
+
+      document.querySelectorAll('.aa-tab').forEach(btn => {
+        const isActive = btn.dataset.aaTab === tab;
+        btn.className = isActive
+          ? 'aa-tab px-4 py-1.5 rounded font-label text-label-md bg-olive-green text-white transition-colors duration-state-change'
+          : 'aa-tab px-4 py-1.5 rounded font-label text-label-md text-light-on-surface-variant hover:text-charcoal-brown transition-colors duration-state-change';
+      });
+    }
+
+    document.querySelectorAll('.aa-tab').forEach(btn => btn.addEventListener('click', () => switchTab(btn.dataset.aaTab)));
+    switchTab(activeTab);
+
+    const toggle = document.getElementById('workflow-toggle');
+    const statusText = document.getElementById('workflow-status-text');
+    toggle.addEventListener('change', () => {
+      statusText.textContent = toggle.checked ? 'Active' : 'Paused';
+      statusText.className = toggle.checked ? 'font-label text-label-md text-olive-green' : 'font-label text-label-md text-deep-burgundy';
+    });
+
+    document.getElementById('add-step-btn').addEventListener('click', () => {
+      const canvas = document.getElementById('workflow-canvas');
+      const addBtn = document.getElementById('add-step-btn');
+      const node = document.createElement('div');
+      node.className = 'w-full max-w-md bg-white rounded-lg border border-olive-green p-4 shadow-sm flex items-center justify-between gap-3';
+      node.innerHTML = `<div class="flex items-center gap-3"><span class="w-9 h-9 rounded bg-olive-tint text-olive-green inline-flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">notifications_active</span></span><div><span class="font-label text-label-sm text-olive-green uppercase">Action</span><p class="font-title text-title-md text-charcoal-brown">Notify Account Owner</p></div></div><span class="font-label text-label-md text-light-on-surface-variant">Slack / Email</span>`;
+      const line = document.createElement('div');
+      line.className = 'w-0.5 h-6 bg-warm-cream';
+      canvas.insertBefore(node, addBtn);
+      canvas.insertBefore(line, addBtn);
+    });
+  </script>
+
+
+</body></html>
